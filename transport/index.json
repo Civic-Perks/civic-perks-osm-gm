@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "GM",
+  "name": "Gambia"
+ },
+ "at": "2026-12-22T09:36:05Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 90,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 90,
+   "bytes": 7595,
+   "south": 13.0733,
+   "north": 13.7919
+  }
+ ],
+ "bytes": 7595,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 2,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 2,
+    "bytes": 505
+   }
+  ],
+  "bytes": 505,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

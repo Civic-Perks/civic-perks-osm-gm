@@ -4,8 +4,9 @@ The named places and the cities of **Gambia** (GM), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 4,753 places in 1 part(s) of this repository
+- 4,756 places in 1 part(s) of this repository
 - 1,488 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 90 transport stops and 2 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
